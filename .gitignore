@@ -1,0 +1,28 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin compiler cache
+.kotlin/
+
+# Android Studio project settings (machine-specific)
+/.idea/
+
+# Firebase config with project keys: each developer adds their own (see README)
+google-services.json
+
+# Personal notes, not part of the repository
+/TOURNOTE_GUIDE.md
+/DEMO_SCRIPT.md
